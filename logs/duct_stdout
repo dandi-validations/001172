@@ -1,0 +1,72 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001172 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM05/sub-grabAM05_ses-11222019-spont_behavior+image+ophys/adb94bf6-d630-421a-9345-009016870112_external_file_0.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM05/sub-grabAM05_ses-11232019-airpuffs_behavior+image+ophys/4a8314bc-1ecb-4a8f-b8bb-097021c3738b_external_file_0.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM05/sub-grabAM05_ses-11222019-vis-stim_behavior+image+ophys/d29f2876-adbf-4005-b9dd-9ff19a020156_external_file_0.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM05/sub-grabAM05_ses-11252019-vis-stim_behavior+image+ophys/8332f0d8-df3b-4a62-bead-c03657bb2ec4_external_file_0.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM05/sub-grabAM05_ses-11262019-airpuffs_behavior+image+ophys/190709b9-41d7-4ad9-b098-0eb3ab26361b_external_file_0.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM05/sub-grabAM05_ses-11222019-spont_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM06/sub-grabAM06_ses-11222019-spont_behavior+image+ophys/fb385b46-ae3b-42df-91aa-c5231ddb833a_external_file_0.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM05/sub-grabAM05_ses-11252019-vis-stim_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM06/sub-grabAM06_ses-11222019-vis-stim_behavior+image+ophys/d5adb136-e379-499f-bd55-872c33f0102d_external_file_0.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM05/sub-grabAM05_ses-11222019-vis-stim_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM06/sub-grabAM06_ses-11242019-airpuffs_behavior+image+ophys/bc13d4b0-05a3-44f9-ad7f-a22d0bcaa1d7_external_file_0.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM05/sub-grabAM05_ses-11262019-airpuffs_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM06/sub-grabAM06_ses-11252019-vis-stim_behavior+image+ophys/3772ae3c-b2c3-416a-9ed6-44de1762cf69_external_file_0.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM05/sub-grabAM05_ses-11232019-airpuffs_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM07/sub-grabAM07_ses-11232019-spont_behavior+image+ophys/cdc71d86-1838-44b9-8670-b48bf15b2a0d_external_file_0.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM06/sub-grabAM06_ses-11222019-spont_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM07/sub-grabAM07_ses-11232019-vis-stim_behavior+image+ophys/8bd29134-242b-495a-a329-7724055f4301_external_file_0.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM07/sub-grabAM07_ses-11232019-spont_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM07/sub-grabAM07_ses-11242019-airpuffs_behavior+image+ophys/ddbcca06-eb30-4e1f-a713-5ded6426e9a0_external_file_0.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM06/sub-grabAM06_ses-11222019-vis-stim_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM07/sub-grabAM07_ses-11262019-airpuffs_behavior+image+ophys/75419507-7f54-41e6-8a02-7fe1a0c4b5f9_external_file_0.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM06/sub-grabAM06_ses-11252019-vis-stim_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM08/sub-grabAM08_ses-11232019-spont_behavior+image+ophys/4db2ed00-bd87-486d-853e-58c8e1e1ebf8_external_file_0.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM06/sub-grabAM06_ses-11242019-airpuffs_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM08/sub-grabAM08_ses-11232019-vis-stim_behavior+image+ophys/7f9f0369-f67a-4023-9a13-2dff1b692b14_external_file_0.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM07/sub-grabAM07_ses-11232019-vis-stim_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM08/sub-grabAM08_ses-11242019-airpuffs_behavior+image+ophys/4ce1efbe-f683-4e43-a413-bda85133f062_external_file_0.avi (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM08/sub-grabAM08_ses-11232019-spont_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM07/sub-grabAM07_ses-11242019-airpuffs_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM08/sub-grabAM08_ses-11232019-vis-stim_behavior+image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001172/sub-grabAM07/sub-grabAM07_ses-11262019-airpuffs_behavior+image+ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 31)
+Registered 31 of 31 files with their S3 URLs (none downloaded).
+Left out 1 files that the manifest gives no SHA-256 digest. Each is reported as an error.
+=== Validating Dandiset 001172 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 1
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/001172/001172/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001172/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
