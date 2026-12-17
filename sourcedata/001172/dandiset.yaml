@@ -1,0 +1,345 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.8/context.json
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0001950
+  name: neocortex
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/UBERON_0025595
+  name: cholinergic system
+  schemaKey: Anatomy
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  approach:
+  - name: behavioral approach
+    schemaKey: ApproachType
+  - name: microscopy approach; cell population imaging
+    schemaKey: ApproachType
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: surgical technique
+    schemaKey: MeasurementTechniqueType
+  - name: behavioral technique
+    schemaKey: MeasurementTechniqueType
+  - name: analytical technique
+    schemaKey: MeasurementTechniqueType
+  - name: one-photon microscopy technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 445164008858
+  numberOfFiles: 47
+  numberOfSamples: 1
+  numberOfSubjects: 4
+  schemaKey: AssetsSummary
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
+    name: Mus musculus - House mouse
+    schemaKey: SpeciesType
+  variableMeasured:
+  - EyeTracking
+  - SpatialSeries
+  - ImagingPlane
+  - PlaneSegmentation
+  - PupilTracking
+  - ProcessingModule
+  - OpticalChannel
+  - OnePhotonSeries
+  - RoiResponseSeries
+citation: Lohani, Sweyta; Moberly, Andrew H.; Benisty, Hadas; Landa, Boris; Jing,
+  Miao; Li, Yulong; Higley, Michael J.; Cardin, Jessica A. (2026) Dual-color mesoscopic
+  imaging of both ACh and calcium across the neocortex of awake mice (Version draft)
+  [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001172/draft
+contributor:
+- affiliation:
+  - identifier: https://ror.org/03v76x132
+    name: Yale University
+    schemaKey: Affiliation
+  identifier: 0000-0001-8209-5303
+  includeInCitation: true
+  name: Lohani, Sweyta
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:Methodology
+  - dcite:DataCollector
+  - dcite:FormalAnalysis
+  - dcite:FundingAcquisition
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/03v76x132
+    name: Yale University
+    schemaKey: Affiliation
+  identifier: 0000-0003-0198-3355
+  includeInCitation: true
+  name: Moberly, Andrew H.
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:Methodology
+  - dcite:DataCollector
+  - dcite:FormalAnalysis
+  - dcite:FundingAcquisition
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/03v76x132
+    name: Yale University
+    schemaKey: Affiliation
+  identifier: 0000-0001-6308-2267
+  includeInCitation: true
+  name: Benisty, Hadas
+  roleName:
+  - dcite:Author
+  - dcite:FormalAnalysis
+  - dcite:FundingAcquisition
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/03v76x132
+    name: Yale University
+    schemaKey: Affiliation
+  identifier: 0000-0003-3472-8828
+  includeInCitation: true
+  name: Landa, Boris
+  roleName:
+  - dcite:Author
+  - dcite:FormalAnalysis
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/029819q61
+    name: Chinese Institute for Brain Research
+    schemaKey: Affiliation
+  identifier: 0000-0002-7782-5065
+  includeInCitation: true
+  name: Jing, Miao
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:Methodology
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/02v51f717
+    name: Peking University
+    schemaKey: Affiliation
+  - identifier: https://ror.org/029819q61
+    name: Chinese Institute for Brain Research
+    schemaKey: Affiliation
+  - identifier: https://ror.org/05kje8j93
+    name: Center for Life Sciences
+    schemaKey: Affiliation
+  identifier: 0000-0002-9166-9919
+  includeInCitation: true
+  name: Li, Yulong
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:Methodology
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/03v76x132
+    name: Yale University
+    schemaKey: Affiliation
+  email: michael.higley@yale.edu
+  identifier: 0000-0002-5424-6730
+  includeInCitation: true
+  name: Higley, Michael J.
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:Methodology
+  - dcite:FundingAcquisition
+  - dcite:ContactPerson
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/03v76x132
+    name: Yale University
+    schemaKey: Affiliation
+  email: jess.cardin@yale.edu
+  identifier: 0000-0002-8209-5466
+  includeInCitation: true
+  name: Cardin, Jessica A.
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:Methodology
+  - dcite:FundingAcquisition
+  - dcite:ContactPerson
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
+    schemaKey: Affiliation
+  identifier: 0000-0001-5182-0541
+  includeInCitation: false
+  name: Trapani, Alessandra
+  roleName:
+  - dcite:DataCurator
+  schemaKey: Person
+- awardNumber: R01MH099045
+  identifier: https://ror.org/04xeg9z08
+  includeInCitation: false
+  name: National Institute of Mental Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R21MH121841
+  identifier: https://ror.org/04xeg9z08
+  includeInCitation: false
+  name: National Institute of Mental Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R01MH113852
+  identifier: https://ror.org/04xeg9z08
+  includeInCitation: false
+  name: National Institute of Mental Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: DP1EY033975
+  identifier: https://ror.org/03wkg3b53
+  includeInCitation: false
+  name: National Eye Institute
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R01EY022951
+  identifier: https://ror.org/03wkg3b53
+  includeInCitation: false
+  name: National Eye Institute
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: EY031133
+  identifier: https://ror.org/03wkg3b53
+  includeInCitation: false
+  name: National Eye Institute
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: EY026878
+  identifier: https://ror.org/03wkg3b53
+  includeInCitation: false
+  name: National Eye Institute
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- includeInCitation: false
+  name: Kavli Institute of Neuroscience
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: SFARI Research Grant
+  identifier: https://ror.org/01cmst727
+  includeInCitation: false
+  name: Simons Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- includeInCitation: false
+  name: Swebilius Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- identifier: https://ror.org/03zj4c476
+  includeInCitation: false
+  name: Aligning Science Across Parkinson's
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- includeInCitation: false
+  name: Ludwig Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: Young Investigator Grant
+  identifier: https://ror.org/03a63f080
+  includeInCitation: false
+  name: Brain and Behavior Research Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- identifier: https://ror.org/04eqn7j88
+  includeInCitation: false
+  name: Swartz Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+dateCreated: '2024-08-14T12:41:51.861328+00:00'
+description: 'Dual-color mesoscopic imaging of acetylcholine (ACh) and calcium across
+  the dorsal neocortex of awake mice, with simultaneous measures of behavioral state.
+  Mice expressed the ACh sensor ACh3.0 and the red calcium indicator jRCaMP1b throughout
+  the brain after neonatal viral injections, and were imaged through the intact skull
+  while head-fixed and free to run on a wheel. Each session interleaves three excitation
+  wavelengths frame by frame: 470 nm for ACh3.0, 575 nm for jRCaMP1b, and 395 nm,
+  a control channel used to correct both signals for hemodynamic changes. Behavior
+  includes wheel speed and locomotion epochs, pupil diameter and facial movement from
+  a face camera analysed with FaceMap. Sessions are spontaneous activity, visual stimulation
+  with drifting gratings of varying contrast, or air puffs to the back.
+
+
+  Each NWB file contains the raw imaging of the three channels, the hemodynamically
+  corrected DF/F movies, the DF/F averaged over 56 Allen CCFv3 parcels, a data-driven
+  parcellation (LSSC) of the calcium signal with its traces, the behavioral measures
+  and stimulus times, and the face video as a linked file.
+
+
+  The paper finds that higher arousal, seen in different motor behaviors, is associated
+  with spatiotemporally dynamic patterns of cholinergic modulation and stronger large-scale
+  correlations between cortical areas, and that ACh provides a dynamic and spatially
+  heterogeneous signal linking fluctuations in behavior to the functional reorganization
+  of cortical networks.'
+ethicsApproval: []
+id: DANDI:001172/draft
+identifier: DANDI:001172
+keywords:
+- acetylcholine
+- ACh3.0
+- jRCaMP1b
+- calcium imaging
+- dual-color mesoscopic imaging
+- widefield imaging
+- neocortex
+- cholinergic modulation
+- behavioral state
+- arousal
+- locomotion
+- pupil
+- facial movement
+- cortical networks
+- Allen CCF parcellation
+- mouse
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/001172/versions/draft/assets/
+name: Dual-color mesoscopic imaging of both ACh and calcium across the neocortex of
+  awake mice.
+relatedResource:
+- identifier: https://doi.org/10.1038/s41593-022-01202-6
+  name: Spatiotemporally heterogeneous coordination of cholinergic and neocortical
+    activity
+  relation: dcite:IsDescribedBy
+  repository: Nature Neuroscience
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://doi.org/10.1038/s41593-022-01202-6
+- name: MATLAB code for preprocessing dual-color mesoscopic images
+  relation: dcite:IsCompiledBy
+  repository: Lohani_Moberly_et_al_2022
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/cardin-higley-lab/Lohani_Moberly_et_al_2022
+- identifier: https://github.com/catalystneuro/higley-lab-to-nwb
+  name: higley-lab-to-nwb
+  relation: dcite:IsCompiledBy
+  repository: GitHub
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/catalystneuro/higley-lab-to-nwb
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.8
+url: https://dandiarchive.org/dandiset/001172/draft
+version: draft
+wasGeneratedBy: []
