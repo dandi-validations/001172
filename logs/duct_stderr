@@ -1,0 +1,63 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-24 14:29:30,297 [    INFO] Validating 31 files
+2026-12-24 14:29:53,625 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:29:53,741 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:29:53,766 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:29:54,128 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:29:54,298 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:29:54,394 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:29:54,553 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:29:54,672 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:30:17,385 [    INFO] [1/31] sub-grabAM06/sub-grabAM06_ses-11222019-spont_behavior+image+ophys.nwb: 1 issue
+2026-12-24 14:30:17,612 [    INFO] [2/31] sub-grabAM07/sub-grabAM07_ses-11232019-spont_behavior+image+ophys.nwb: 1 issue
+2026-12-24 14:30:21,529 [    INFO] [3/31] sub-grabAM07/sub-grabAM07_ses-11232019-vis-stim_behavior+image+ophys.nwb: 1 issue
+2026-12-24 14:30:21,873 [    INFO] [4/31] sub-grabAM06/sub-grabAM06_ses-11222019-vis-stim_behavior+image+ophys.nwb: 1 issue
+2026-12-24 14:30:23,536 [    INFO] [5/31] sub-grabAM06/sub-grabAM06_ses-11252019-vis-stim_behavior+image+ophys.nwb: 1 issue
+2026-12-24 14:30:24,831 [    INFO] [6/31] sub-grabAM07/sub-grabAM07_ses-11242019-airpuffs_behavior+image+ophys.nwb: 1 issue
+2026-12-24 14:30:25,914 [    INFO] [7/31] sub-grabAM06/sub-grabAM06_ses-11242019-airpuffs_behavior+image+ophys.nwb: 1 issue
+2026-12-24 14:30:28,318 [    INFO] [8/31] sub-grabAM07/sub-grabAM07_ses-11262019-airpuffs_behavior+image+ophys.nwb: 1 issue
+2026-12-24 14:30:29,019 [    INFO] [9/31] sub-grabAM07/sub-grabAM07_ses-11232019-vis-stim_behavior+image+ophys/8bd29134-242b-495a-a329-7724055f4301_external_file_0.avi: OK
+2026-12-24 14:30:29,116 [    INFO] [10/31] sub-grabAM07/sub-grabAM07_ses-11242019-airpuffs_behavior+image+ophys/ddbcca06-eb30-4e1f-a713-5ded6426e9a0_external_file_0.avi: OK
+2026-12-24 14:30:49,635 [    INFO] [11/31] sub-grabAM05/sub-grabAM05_ses-11222019-vis-stim_behavior+image+ophys.nwb: 1 issue
+2026-12-24 14:30:49,713 [    INFO] [12/31] sub-grabAM07/sub-grabAM07_ses-11232019-spont_behavior+image+ophys/cdc71d86-1838-44b9-8670-b48bf15b2a0d_external_file_0.avi: OK
+2026-12-24 14:31:03,356 [    INFO] [13/31] sub-grabAM08/sub-grabAM08_ses-11232019-spont_behavior+image+ophys.nwb: 1 issue
+2026-12-24 14:31:04,430 [    INFO] [14/31] sub-grabAM05/sub-grabAM05_ses-11222019-spont_behavior+image+ophys.nwb: 1 issue
+2026-12-24 14:31:06,303 [    INFO] [15/31] sub-grabAM08/sub-grabAM08_ses-11232019-vis-stim_behavior+image+ophys.nwb: 1 issue
+2026-12-24 14:31:07,088 [    INFO] [16/31] sub-grabAM05/sub-grabAM05_ses-11232019-airpuffs_behavior+image+ophys.nwb: 1 issue
+2026-12-24 14:31:07,696 [    INFO] [17/31] sub-grabAM05/sub-grabAM05_ses-11252019-vis-stim_behavior+image+ophys.nwb: 1 issue
+2026-12-24 14:31:08,082 [    INFO] [18/31] sub-grabAM05/sub-grabAM05_ses-11262019-airpuffs_behavior+image+ophys.nwb: 1 issue
+2026-12-24 14:31:08,157 [    INFO] [19/31] sub-grabAM07/sub-grabAM07_ses-11262019-airpuffs_behavior+image+ophys/75419507-7f54-41e6-8a02-7fe1a0c4b5f9_external_file_0.avi: OK
+2026-12-24 14:31:08,233 [    INFO] [20/31] sub-grabAM06/sub-grabAM06_ses-11252019-vis-stim_behavior+image+ophys/3772ae3c-b2c3-416a-9ed6-44de1762cf69_external_file_0.avi: OK
+2026-12-24 14:31:08,314 [    INFO] [21/31] sub-grabAM06/sub-grabAM06_ses-11242019-airpuffs_behavior+image+ophys/bc13d4b0-05a3-44f9-ad7f-a22d0bcaa1d7_external_file_0.avi: OK
+2026-12-24 14:31:08,398 [    INFO] [22/31] sub-grabAM06/sub-grabAM06_ses-11222019-vis-stim_behavior+image+ophys/d5adb136-e379-499f-bd55-872c33f0102d_external_file_0.avi: OK
+2026-12-24 14:31:08,481 [    INFO] [23/31] sub-grabAM06/sub-grabAM06_ses-11222019-spont_behavior+image+ophys/fb385b46-ae3b-42df-91aa-c5231ddb833a_external_file_0.avi: OK
+2026-12-24 14:31:08,559 [    INFO] [24/31] sub-grabAM05/sub-grabAM05_ses-11222019-vis-stim_behavior+image+ophys/d29f2876-adbf-4005-b9dd-9ff19a020156_external_file_0.avi: OK
+2026-12-24 14:31:08,644 [    INFO] [25/31] sub-grabAM05/sub-grabAM05_ses-11262019-airpuffs_behavior+image+ophys/190709b9-41d7-4ad9-b098-0eb3ab26361b_external_file_0.avi: OK
+2026-12-24 14:31:08,729 [    INFO] [26/31] sub-grabAM05/sub-grabAM05_ses-11252019-vis-stim_behavior+image+ophys/8332f0d8-df3b-4a62-bead-c03657bb2ec4_external_file_0.avi: OK
+2026-12-24 14:31:08,808 [    INFO] [27/31] sub-grabAM05/sub-grabAM05_ses-11222019-spont_behavior+image+ophys/adb94bf6-d630-421a-9345-009016870112_external_file_0.avi: OK
+2026-12-24 14:31:08,889 [    INFO] [28/31] sub-grabAM05/sub-grabAM05_ses-11232019-airpuffs_behavior+image+ophys/4a8314bc-1ecb-4a8f-b8bb-097021c3738b_external_file_0.avi: OK
+2026-12-24 14:31:08,968 [    INFO] [29/31] sub-grabAM08/sub-grabAM08_ses-11232019-spont_behavior+image+ophys/4db2ed00-bd87-486d-853e-58c8e1e1ebf8_external_file_0.avi: OK
+2026-12-24 14:31:09,052 [    INFO] [30/31] sub-grabAM08/sub-grabAM08_ses-11232019-vis-stim_behavior+image+ophys/7f9f0369-f67a-4023-9a13-2dff1b692b14_external_file_0.avi: OK
+2026-12-24 14:31:09,132 [    INFO] [31/31] sub-grabAM08/sub-grabAM08_ses-11242019-airpuffs_behavior+image+ophys/4ce1efbe-f683-4e43-a413-bda85133f062_external_file_0.avi: OK
+2026-12-24 14:31:10,500 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 46
+By severity:
+  ERROR: 15
+  INFO: 31
+By validator:
+  dandi: 31
+  nwbinspector: 15
+By standard:
+  DANDI-LAYOUT: 31
+  N/A: 15
+2026-12-24 14:31:10,501 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.29.27Z-4508.log
+2026-12-24 14:31:11,267 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.31.11Z-10397.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
